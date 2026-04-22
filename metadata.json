@@ -1,0 +1,13 @@
+{
+  "name": "Remix: Nur Islamic App",
+  "description": "A premium, high-performance Islamic mobile experience featuring Quran, Prayer Times, Qibla, and Smart Tasbeeh.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Quran Reading \u0026 Audio",
+    "Real-time Qibla Compass",
+    "Location-based Prayer Times",
+    "Digital Tasbeeh \u0026 Azkar"
+  ]
+}
